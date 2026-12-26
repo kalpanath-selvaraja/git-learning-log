@@ -1,8 +1,5 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://nextwork.ai/static/nextwork-logo-paper.svg" /><img src="https://nextwork.ai/static/nextwork-logo-leather.svg" alt="NextWork" width="300" /></picture>
 
 # Learn Git Fundamentals
-
-**Project Link:** [View Project](https://nextwork.ai/projects/8bf3bcb5-a70d-418a-9c76-251365f69028)
 
 **Author:** Kalpanath
 
@@ -16,7 +13,6 @@ First, I needed to check my computer's environment before starting to learn Git 
 - Looked at the desktop wallpaper and taskbar to make sure everything was ready for the workspace setup.
 - Confirmed no overlapping windows were open on the screen.
 
-![Screenshot from your recording, Dec 26, 3:40 PM](https://nextwork.ai/appreciative_magenta_shy_karearea/uploads/img_1798281878544_14f048b0.jpg)
 
 This left me ready to begin working with the command line.
 
