@@ -16,6 +16,7 @@ This file documents the git undo and recovery tools I've learned.
 - git reverse is safe for shared/pushed branches because it doesn't rewrite history 
 - The original commit stays in the log, plus a new "undo" commit is added
 - WRONG: always rebase shared branches to keep history clean
+- Re Try
 
 ## Reflog
 
