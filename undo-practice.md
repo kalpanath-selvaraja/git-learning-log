@@ -39,4 +39,18 @@ Revert Test 2
 - git bisect bad: mark current commit as containing the bug
 - git bisect good <ref>: mark a known-good commit
 - Git checks out middle commits; you test and mark good/bad
+
 - git bisect reset: end the session and return to original HEAD
+
+- git bisect reset: end the session and return to original HEAD
+
+## Collaboration
+
+- Use branches to work in parallel without stepping on each other's changes
+- Pull requests let teammates review your work before merging
+
+## Advanced Tips
+
+- Use git stash to temporarily shelve changes
+- Combine interactive rebase with cherry-pick for complex workflows
+
