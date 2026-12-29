@@ -9,3 +9,9 @@ This file documents the git undo and recovery tools I've learned.
 - git reset --mixed HEAD~1: undo last commit, keep changes in working directory (default)
 - git reset --hard HEAD~1: undo last commit and discard all changes (dangerous!)
 - Only use reset on commits that haven't been pushed --soft HEAD~1: undo last commit, keep changes staged
+
+## Revert
+
+- git revert HEAD: create a new commit that undoes the last commit
+- git reverse is safe for shared/pushed branches because it doesn't rewrite history 
+- The original commit stays in the log, plus a new "undo" commit is added
